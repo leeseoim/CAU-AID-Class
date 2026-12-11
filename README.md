@@ -59,7 +59,7 @@ This project is licensed under the [MIT License](LICENSE).
 
 
 ## Author
-Developed by Lee Seoim
+Developed by Choi Eunwoo(https://github.com/leeseoim/CAU-AID-Class/edit/main/README.md)
 
 
 ---
